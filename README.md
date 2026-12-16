@@ -29,7 +29,7 @@ Contributions welcome! Please submit a pull request.
 
 ## Quality Monitoring
 
-This repository uses [Scorecards](https://github.com/feddericovonwernich/scorecards) for continuous quality monitoring.
+This repository uses [Scorecards](https://github.com/fvw-scorecards/scorecards) for continuous quality monitoring.
 
 ## License
 
